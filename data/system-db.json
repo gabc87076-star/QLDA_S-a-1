@@ -1,0 +1,3662 @@
+{
+  "version": 14,
+  "updatedAt": "19/11/2026 18:07",
+  "users": [
+    {
+      "id": "user-phan-thanh-tung",
+      "name": "Phan Thanh Tùng",
+      "username": "phan.thanh.tung",
+      "role": "owner",
+      "roleTitle": "Chủ chuỗi",
+      "avatar": "PT",
+      "branchAssigned": "Tất cả chi nhánh",
+      "passwordHash": "$2b$10$WXhBkpwioo2ikLFgw5c1DOcOeX8Ydp4E.2Ols7dfSD1gkbt2FT0QK",
+      "mustChangePassword": true
+    },
+    {
+      "id": "user-phan-thanh-minh",
+      "name": "Quản lý cửa hàng",
+      "username": "phan.thanh.minh",
+      "role": "manager",
+      "roleTitle": "Quản lý cửa hàng",
+      "avatar": "PM",
+      "branchAssigned": "Đào Duy Anh",
+      "passwordHash": "$2b$10$WXhBkpwioo2ikLFgw5c1DOcOeX8Ydp4E.2Ols7dfSD1gkbt2FT0QK",
+      "mustChangePassword": true
+    },
+    {
+      "id": "user-nguyen-thi-mai",
+      "name": "Nhân viên",
+      "username": "nguyen.thi.mai",
+      "role": "staff",
+      "roleTitle": "Nhân viên",
+      "avatar": "NM",
+      "branchAssigned": "Đào Duy Anh",
+      "passwordHash": "$2b$10$WXhBkpwioo2ikLFgw5c1DOcOeX8Ydp4E.2Ols7dfSD1gkbt2FT0QK",
+      "mustChangePassword": true
+    }
+  ],
+  "branches": [
+    {
+      "id": "dao-duy-anh",
+      "name": "Đào Duy Anh",
+      "fullName": "Chi nhánh Đào Duy Anh",
+      "address": "Số 7 Đào Duy Anh, Đống Đa"
+    },
+    {
+      "id": "lang-ha",
+      "name": "Láng Hạ",
+      "fullName": "Chi nhánh Láng Hạ",
+      "address": "Số 16, Ngõ 59 Láng Hạ, Ba Đình"
+    },
+    {
+      "id": "hoang-quoc-viet",
+      "name": "Hoàng Quốc Việt",
+      "fullName": "Chi nhánh Hoàng Quốc Việt",
+      "address": "BT24 KĐT mới Nghĩa Đô, Ngõ 106 Hoàng Quốc Việt, Bắc Từ Liêm"
+    },
+    {
+      "id": "thai-ha",
+      "name": "Thái Hà",
+      "fullName": "Chi nhánh Thái Hà",
+      "address": "Số 34 Ngõ 131 Thái Hà, Đống Đa"
+    },
+    {
+      "id": "ham-nghi",
+      "name": "Hàm Nghi",
+      "fullName": "Chi nhánh Hàm Nghi",
+      "address": "TT01 KĐT Mon City, Số 04 Hàm Nghi, Nam Từ Liêm"
+    },
+    {
+      "id": "nguyen-van-cu",
+      "name": "Nguyễn Văn Cừ",
+      "fullName": "Chi nhánh Nguyễn Văn Cừ",
+      "address": "Số 485 Nguyễn Văn Cừ, Long Biên"
+    },
+    {
+      "id": "thuong-dinh",
+      "name": "Thượng Đình",
+      "fullName": "Chi nhánh Thượng Đình",
+      "address": "Số 278 Thượng Đình, Thanh Xuân"
+    }
+  ],
+  "shifts": [
+    {
+      "id": "morning",
+      "name": "Ca Sáng",
+      "startTime": "06:00",
+      "endTime": "11:59"
+    },
+    {
+      "id": "afternoon",
+      "name": "Ca Chiều",
+      "startTime": "12:00",
+      "endTime": "17:59"
+    },
+    {
+      "id": "evening",
+      "name": "Ca Tối",
+      "startTime": "18:00",
+      "endTime": "23:59"
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-a01",
+      "code": "A01",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-a02",
+      "code": "A02",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-a02",
+      "guests": 3,
+      "checkInTime": "18:25",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-a04",
+      "code": "A04",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-a05",
+      "code": "A05",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 5
+    },
+    {
+      "id": "tbl-a06",
+      "code": "A06",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-a06",
+      "guests": 5,
+      "checkInTime": "18:30",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 6
+    },
+    {
+      "id": "tbl-a07",
+      "code": "A07",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 7
+    },
+    {
+      "id": "tbl-a08",
+      "code": "A08",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 8
+    },
+    {
+      "id": "tbl-a09",
+      "code": "A09",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-a09",
+      "guests": 5,
+      "checkInTime": "19:10",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 9
+    },
+    {
+      "id": "tbl-a10",
+      "code": "A10",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 10
+    },
+    {
+      "id": "tbl-a11",
+      "code": "A11",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-a11",
+      "guests": 2,
+      "checkInTime": "19:15",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 11
+    },
+    {
+      "id": "tbl-a12",
+      "code": "A12",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 12
+    },
+    {
+      "id": "tbl-b01",
+      "code": "B01",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-b02",
+      "code": "B02",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-b03",
+      "code": "B03",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-b04",
+      "code": "B04",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-c01",
+      "code": "C01",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Đào Duy Anh",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-lh-a01",
+      "code": "A01",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-lh-a02",
+      "code": "A02",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-lh-a02",
+      "guests": 4,
+      "checkInTime": "18:20",
+      "branch": "Láng Hạ",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-lh-a03",
+      "code": "A03",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-lh-a04",
+      "code": "A04",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-lh-a05",
+      "code": "A05",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 5
+    },
+    {
+      "id": "tbl-lh-a06",
+      "code": "A06",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-lh-a06",
+      "guests": 5,
+      "checkInTime": "18:45",
+      "branch": "Láng Hạ",
+      "tableNumber": 6
+    },
+    {
+      "id": "tbl-lh-b01",
+      "code": "B01",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-lh-b02",
+      "code": "B02",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-lh-b02",
+      "guests": 6,
+      "checkInTime": "19:05",
+      "branch": "Láng Hạ",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-lh-b03",
+      "code": "B03",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-lh-b04",
+      "code": "B04",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-lh-c01",
+      "code": "C01",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-lh-c02",
+      "code": "C02",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Láng Hạ",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-cg-a01",
+      "code": "A01",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-cg-a02",
+      "code": "A02",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-cg-a02",
+      "guests": 3,
+      "checkInTime": "18:15",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-cg-a03",
+      "code": "A03",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-cg-a04",
+      "code": "A04",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-cg-a05",
+      "code": "A05",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 5
+    },
+    {
+      "id": "tbl-cg-a06",
+      "code": "A06",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-cg-a06",
+      "guests": 5,
+      "checkInTime": "18:55",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 6
+    },
+    {
+      "id": "tbl-cg-a07",
+      "code": "A07",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 7
+    },
+    {
+      "id": "tbl-cg-a08",
+      "code": "A08",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 8
+    },
+    {
+      "id": "tbl-cg-b01",
+      "code": "B01",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-cg-b02",
+      "code": "B02",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-cg-b02",
+      "guests": 4,
+      "checkInTime": "19:05",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-cg-b03",
+      "code": "B03",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-cg-b04",
+      "code": "B04",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-cg-c01",
+      "code": "C01",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-cg-c02",
+      "code": "C02",
+      "area": "Khu C",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hoàng Quốc Việt",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-th-a01",
+      "code": "A01",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-th-a02",
+      "code": "A02",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-th-a02",
+      "guests": 2,
+      "checkInTime": "18:20",
+      "branch": "Thái Hà",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-th-a03",
+      "code": "A03",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-th-a04",
+      "code": "A04",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-th-a05",
+      "code": "A05",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 5
+    },
+    {
+      "id": "tbl-th-a06",
+      "code": "A06",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-th-a06",
+      "guests": 4,
+      "checkInTime": "18:50",
+      "branch": "Thái Hà",
+      "tableNumber": 6
+    },
+    {
+      "id": "tbl-th-a07",
+      "code": "A07",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 7
+    },
+    {
+      "id": "tbl-th-b01",
+      "code": "B01",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-th-b02",
+      "code": "B02",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-th-c01",
+      "code": "C01",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Thái Hà",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-hd-a01",
+      "code": "A01",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-hd-a02",
+      "code": "A02",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-hd-a02",
+      "guests": 4,
+      "checkInTime": "18:10",
+      "branch": "Hàm Nghi",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-hd-a03",
+      "code": "A03",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-hd-a04",
+      "code": "A04",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-hd-a05",
+      "code": "A05",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 5
+    },
+    {
+      "id": "tbl-hd-a06",
+      "code": "A06",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-hd-a06",
+      "guests": 5,
+      "checkInTime": "19:00",
+      "branch": "Hàm Nghi",
+      "tableNumber": 6
+    },
+    {
+      "id": "tbl-hd-a07",
+      "code": "A07",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 7
+    },
+    {
+      "id": "tbl-hd-a08",
+      "code": "A08",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 8
+    },
+    {
+      "id": "tbl-hd-b01",
+      "code": "B01",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-hd-b02",
+      "code": "B02",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-hd-b03",
+      "code": "B03",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-hd-c01",
+      "code": "C01",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Hàm Nghi",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-nvc-a01",
+      "code": "A01",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-nvc-a02",
+      "code": "A02",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-nvc-a02",
+      "guests": 3,
+      "checkInTime": "18:35",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-nvc-a03",
+      "code": "A03",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-nvc-a04",
+      "code": "A04",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-nvc-a05",
+      "code": "A05",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 5
+    },
+    {
+      "id": "tbl-nvc-a06",
+      "code": "A06",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-nvc-a06",
+      "guests": 4,
+      "checkInTime": "19:00",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 6
+    },
+    {
+      "id": "tbl-nvc-b01",
+      "code": "B01",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-nvc-b02",
+      "code": "B02",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-nvc-b03",
+      "code": "B03",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-nvc-c01",
+      "code": "C01",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Nguyễn Văn Cừ",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-td-a01",
+      "code": "A01",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-td-a02",
+      "code": "A02",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "occupied",
+      "currentOrderId": "order-td-a02",
+      "guests": 4,
+      "checkInTime": "18:40",
+      "branch": "Thượng Đình",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-td-a03",
+      "code": "A03",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-td-a04",
+      "code": "A04",
+      "area": "Khu A",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 4
+    },
+    {
+      "id": "tbl-td-a05",
+      "code": "A05",
+      "area": "Khu A",
+      "capacity": 2,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 5
+    },
+    {
+      "id": "tbl-td-a06",
+      "code": "A06",
+      "area": "Khu A",
+      "capacity": 6,
+      "status": "occupied",
+      "currentOrderId": "order-td-a06",
+      "guests": 5,
+      "checkInTime": "19:10",
+      "branch": "Thượng Đình",
+      "tableNumber": 6
+    },
+    {
+      "id": "tbl-td-b01",
+      "code": "B01",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 1
+    },
+    {
+      "id": "tbl-td-b02",
+      "code": "B02",
+      "area": "Khu B",
+      "capacity": 6,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 2
+    },
+    {
+      "id": "tbl-td-b03",
+      "code": "B03",
+      "area": "Khu B",
+      "capacity": 4,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 3
+    },
+    {
+      "id": "tbl-td-c01",
+      "code": "C01",
+      "area": "Khu C",
+      "capacity": 8,
+      "status": "available",
+      "branch": "Thượng Đình",
+      "tableNumber": 1
+    }
+  ],
+  "sets": [
+    {
+      "id": "set-buffet-149k",
+      "name": "BUFFET 149K/NGƯỜI",
+      "badge": "TIÊU CHUẨN",
+      "type": "Lẩu",
+      "adultPrice": 149000,
+      "childPrice": 60000,
+      "description": "Gói buffet lẩu tiêu chuẩn trứ danh Lẩu Phan với nước lẩu đậm đà, thịt bò mềm ướp sữa, 14 loại rau nấm và đồ viên tươi ngon.",
+      "imageUrl": "https://images.unsplash.com/photo-1547928576-a4a33237cbc3?auto=format&fit=crop&w=800&q=80",
+      "broths": [
+        {
+          "name": "Lẩu Mala",
+          "tag": "Cay nồng tê cay",
+          "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Kim Chi",
+          "tag": "Chua cay thanh ngọt",
+          "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Thái",
+          "tag": "Chua cay cốt dừa",
+          "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Hoa Tiêu",
+          "tag": "Thanh thơm hoa tiêu",
+          "imageUrl": "https://images.unsplash.com/photo-1547928576-a4a33237cbc3?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Cà Chua",
+          "tag": "Chua ngọt tự nhiên",
+          "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "highlightItems": [
+        "Thịt mềm ướp sữa",
+        "Thịt mềm trứng cút",
+        "Ba chỉ ướp dầu ớt",
+        "14 loại rau nấm",
+        "Đồ viên"
+      ],
+      "meats": [
+        {
+          "name": "Thịt mềm ướp sữa",
+          "category": "Đặc trưng",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt mềm trứng cút",
+          "category": "Đặc trưng",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt mềm mỹ vị",
+          "category": "Đặc trưng",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Ba chỉ ướp dầu ớt",
+          "category": "Cay đậm đà",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt bò chín",
+          "category": "Bò tươi"
+        },
+        {
+          "name": "Ba chỉ",
+          "category": "Heo tươi"
+        },
+        {
+          "name": "Bắp non",
+          "category": "Rau củ"
+        },
+        {
+          "name": "Heo mỹ vị",
+          "category": "Heo tươi"
+        },
+        {
+          "name": "Bắp heo",
+          "category": "Heo tươi"
+        },
+        {
+          "name": "Trứng bột biển",
+          "category": "Đặc sắc"
+        },
+        {
+          "name": "Gà đùi",
+          "category": "Gà tươi"
+        },
+        {
+          "name": "Tiết vịt",
+          "category": "Đặc trưng"
+        },
+        {
+          "name": "Ruột vịt",
+          "category": "Đặc trưng"
+        }
+      ],
+      "veggiesAndMushrooms": [
+        "Cải thảo",
+        "Cải chíp",
+        "Bắp cải",
+        "Cải ngọt",
+        "Rau bó xôi",
+        "Rau tiến vua",
+        "Cải mầm",
+        "Rau cần",
+        "Khoai môn",
+        "Khoai lang",
+        "Củ cải",
+        "Nấm hải sản",
+        "Nấm kim châm",
+        "Nấm đùi gà",
+        "Nấm tai mèo",
+        "Đậu hũ",
+        "Khoai tây thái sợi",
+        "Mỳ gói",
+        "Váng đậu",
+        "Miến khoai lang",
+        "Miến dẹt",
+        "Tàu hũ ky đông bắc"
+      ],
+      "meatballs": [
+        "Sủi cảo nhân tôm",
+        "Xúc xích phô mai",
+        "Viên cá nhân nấm",
+        "Chả mực xoắn",
+        "Chả cua Alaska",
+        "Đậu hũ phô mai",
+        "Thanh cua",
+        "Viên cá nhân tôm",
+        "Viên hồ lô",
+        "Sủi cảo Hồng Kông",
+        "Chả tôm xoắn ống",
+        "Chả mực viên",
+        "Chả cá kiểu Hàn Quốc"
+      ],
+      "appetizers": [
+        {
+          "name": "Khoai tây chiên phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Gà Karaage rán giòn",
+          "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bánh phồng cá",
+          "imageUrl": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Hoành thánh kem phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Cheese ball",
+          "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bánh bao chiên",
+          "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "panchan": [
+        "Kim chi Hàn Quốc",
+        "Bắp cải muối",
+        "Củ cải muối giòn"
+      ],
+      "sauces": [
+        "Sốt chao",
+        "Sốt chấm bò cay",
+        "Sốt me chua ngọt",
+        "Sốt sacha",
+        "Vừng trắng rang",
+        "Dấm đen",
+        "Xì dầu ngọt",
+        "Tỏi phi thơm",
+        "Tỏi băm tươi",
+        "Ớt tươi xay",
+        "Dầu ớt cay nồng",
+        "Gia vị đúc hải",
+        "Quất tươi",
+        "Mùi ta thơm"
+      ],
+      "details": [
+        "Thịt mềm ướp sữa",
+        "Thịt mềm trứng cút",
+        "Ba chỉ ướp dầu ớt",
+        "Thịt mềm mỳ vị",
+        "Sủi cảo nhân tôm",
+        "Đậu hũ phô mai",
+        "14 loại rau nấm"
+      ],
+      "isSelling": true,
+      "iconType": "hotpot"
+    },
+    {
+      "id": "set-buffet-199k",
+      "name": "BUFFET 199K/NGƯỜI",
+      "badge": "PHỔ BIẾN",
+      "type": "Lẩu",
+      "adultPrice": 199000,
+      "childPrice": 80000,
+      "description": "Gói buffet được yêu thích hàng đầu Lẩu Phan! Trọn vẹn các món 149K nâng cấp thêm 6 loại thịt bò tươi hảo hạng: Thăn rồng, Gù hoa, Bắp bò, Bê vai và Nạm bò.",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+      "broths": [
+        {
+          "name": "Lẩu Mala",
+          "tag": "Cay tê đậm đà",
+          "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Kim Chi",
+          "tag": "Chua cay Hàn Quốc",
+          "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Thái",
+          "tag": "Chua cay cốt dừa",
+          "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Hoa Tiêu",
+          "tag": "Thơm thảo mộc",
+          "imageUrl": "https://images.unsplash.com/photo-1547928576-a4a33237cbc3?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Cà Chua",
+          "tag": "Thanh mát",
+          "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "highlightItems": [
+        "Thăn rồng tươi",
+        "Gù hoa tươi",
+        "Bắp bò tươi",
+        "Bê vai tươi",
+        "Nạm bò tươi"
+      ],
+      "meats": [
+        {
+          "name": "Thịt bò tươi",
+          "category": "Thịt tươi nâng cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Gù hoa tươi",
+          "category": "Thịt tươi nâng cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thăn rồng tươi",
+          "category": "Thịt tươi nâng cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bắp bò tươi",
+          "category": "Thịt tươi nâng cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bê vai tươi",
+          "category": "Thịt tươi nâng cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Nạm bò tươi",
+          "category": "Thịt tươi nâng cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt mềm ướp sữa",
+          "category": "Bao gồm từ 149K",
+          "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt mềm trứng cút",
+          "category": "Bao gồm từ 149K",
+          "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Ba chỉ ướp dầu ớt",
+          "category": "Bao gồm từ 149K"
+        },
+        {
+          "name": "Khoai đại bản thịt băm mayo",
+          "category": "Món mới ra 1 lần",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "veggiesAndMushrooms": [
+        "Cải thảo",
+        "Cải chíp",
+        "Bắp cải",
+        "Cải ngọt",
+        "Rau bó xôi",
+        "Rau tiến vua",
+        "Cải mầm",
+        "Rau cần",
+        "Khoai môn",
+        "Khoai lang",
+        "Củ cải",
+        "Nấm hải sản",
+        "Nấm kim châm",
+        "Nấm đùi gà",
+        "Nấm tai mèo",
+        "Đậu hũ",
+        "Váng đậu",
+        "Miến khoai lang",
+        "Miến dẹt",
+        "Tàu hũ ky đông bắc"
+      ],
+      "meatballs": [
+        "Sủi cảo nhân tôm",
+        "Xúc xích phô mai",
+        "Viên cá nhân nấm",
+        "Chả mực xoắn",
+        "Chả cua Alaska",
+        "Viên cá nhân tôm",
+        "Viên hồ lô",
+        "Sủi cảo Hồng Kông",
+        "Chả cá kiểu Hàn Quốc",
+        "Đồ viên tươi"
+      ],
+      "appetizers": [
+        {
+          "name": "Khoai tây chiên phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Gà Karaage rán giòn",
+          "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Hoành thánh kem phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Cheese ball",
+          "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "panchan": [
+        "Kim chi Hàn Quốc",
+        "Bắp cải muối",
+        "Củ cải muối giòn"
+      ],
+      "sauces": [
+        "Sốt chao",
+        "Sốt chấm bò cay",
+        "Sốt me",
+        "Sốt sacha",
+        "Vừng trắng",
+        "Dấm đen",
+        "Xì dầu ngọt",
+        "Tỏi phi",
+        "Tỏi băm",
+        "Ớt tươi",
+        "Dầu ớt",
+        "Quất",
+        "Mùi ta"
+      ],
+      "details": [
+        "Thăn rồng tươi",
+        "Gù hoa tươi",
+        "Bắp bò tươi",
+        "Bê vai tươi",
+        "Nạm bò tươi",
+        "Khoai đại bản thịt băm mayo",
+        "Đồ viên tươi"
+      ],
+      "isSelling": true,
+      "iconType": "hotpot"
+    },
+    {
+      "id": "set-buffet-219k",
+      "name": "BUFFET 219K/NGƯỜI",
+      "badge": "NÂNG CẤP",
+      "type": "Lẩu",
+      "adultPrice": 219000,
+      "childPrice": 88000,
+      "description": "Gói buffet nâng cấp đặc sắc với Thịt mềm Mỹ vị, thịt mềm ướp sữa, Xúc xích tứ vị, Lạp xưởng Quảng Đông trứ danh và Sủi cảo Hồng Kông thơm béo.",
+      "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=800&q=80",
+      "broths": [
+        {
+          "name": "Lẩu Mala",
+          "tag": "Cay nồng tê cay",
+          "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Kim Chi",
+          "tag": "Chua cay thanh ngọt",
+          "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Thái",
+          "tag": "Chua cay đậm đà",
+          "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "highlightItems": [
+        "Thịt mềm Mỹ vị",
+        "Thịt mềm ướp sữa",
+        "Thịt mềm trứng cút",
+        "Ba chỉ ướp dầu ớt",
+        "Xúc xích tứ vị"
+      ],
+      "meats": [
+        {
+          "name": "Thịt mềm Mỹ vị",
+          "category": "Đặc sắc 219K",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt mềm ướp sữa",
+          "category": "Thịt mềm độc quyền",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt mềm trứng cút",
+          "category": "Thịt mềm độc quyền",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Ba chỉ ướp dầu ớt",
+          "category": "Thịt ướp đậm đà",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Xúc xích tứ vị",
+          "category": "Đặc sản Quảng Đông",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lạp xưởng Quảng Đông",
+          "category": "Đặc sản Quảng Đông",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Sủi cảo Hồng Kông",
+          "category": "Dimsum cao cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Chả cá Hàn Quốc",
+          "category": "Hải sản"
+        }
+      ],
+      "veggiesAndMushrooms": [
+        "Cải thảo",
+        "Cải chíp",
+        "Bắp cải",
+        "Rau tiến vua",
+        "Cải ngọt",
+        "Rau cần",
+        "Rau mầm",
+        "Khoai môn",
+        "Khoai lang",
+        "Củ cải",
+        "Nấm hải sản",
+        "Nấm kim châm",
+        "Nấm đùi gà",
+        "Nấm tai mèo",
+        "Đậu hũ phô mai",
+        "Thanh cua",
+        "Váng đậu giòn",
+        "Miến khoai lang",
+        "Miến dẹt"
+      ],
+      "meatballs": [
+        "Sủi cảo nhân tôm",
+        "Xúc xích tứ vị",
+        "Chả cá Hàn Quốc",
+        "Viên cá nhân nấm",
+        "Chả mực xoắn",
+        "Viên hồ lô",
+        "Sủi cảo Hồng Kông",
+        "Đậu hũ phô mai"
+      ],
+      "appetizers": [
+        {
+          "name": "Khoai tây chiên phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Gà Karaage rán giòn",
+          "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Hoành thánh kem phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "panchan": [
+        "Kim chi Hàn Quốc",
+        "Bắp cải muối",
+        "Củ cải muối giòn"
+      ],
+      "sauces": [
+        "Sốt chao",
+        "Sốt chấm bò cay",
+        "Sốt me",
+        "Sốt sacha",
+        "Vừng trắng",
+        "Dấm đen",
+        "Xì dầu ngọt",
+        "Tỏi phi",
+        "Tỏi băm",
+        "Ớt tươi",
+        "Quất",
+        "Mùi ta"
+      ],
+      "details": [
+        "Thịt mềm mỳ vị",
+        "Thịt mềm ướp sữa",
+        "Ba chỉ ướp dầu ớt",
+        "Xúc xích tứ vị",
+        "Lạp xưởng Quảng Đông",
+        "Sủi cảo Hồng Kông",
+        "Chả cá Hàn Quốc"
+      ],
+      "isSelling": true,
+      "iconType": "hotpot"
+    },
+    {
+      "id": "set-buffet-299k",
+      "name": "BUFFET 299K/NGƯỜI",
+      "badge": "CAO CẤP",
+      "type": "Kết hợp",
+      "adultPrice": 299000,
+      "childPrice": 120000,
+      "description": "Đỉnh cao ẩm thực Lẩu Phan cao cấp nhất! Trọn vẹn mâm thịt bò tươi vân cẩm thạch hảo hạng, tặng kèm Setra 1 lần (Lòng mỡ, cuống tim, sách bò giòn sần sật), trọn gói Buffet Quầy Line nước ngọt, hoa quả và kem Joyday không giới hạn.",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+      "broths": [
+        {
+          "name": "Lẩu Mala Hoàng Gia",
+          "tag": "Cay nồng tinh tế",
+          "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Kim Chi Thượng Hạng",
+          "tag": "Chua thanh đậm vị",
+          "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lẩu Thái Cốt Dừa Tươi",
+          "tag": "Béo ngậy thơm nồng",
+          "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "highlightItems": [
+        "Gù hoa tươi",
+        "Nạm bò tươi",
+        "Thăn rồng tươi",
+        "Setra 1 lần (Lòng mỡ, Cuống tim, Sách bò)",
+        "Buffet Quầy Line & Kem Joyday"
+      ],
+      "meats": [
+        {
+          "name": "Gù hoa tươi",
+          "category": "Thịt tươi cao cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Nạm bò tươi",
+          "category": "Thịt tươi cao cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thăn rồng tươi",
+          "category": "Thịt tươi cao cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bắp bò tươi",
+          "category": "Thịt tươi cao cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bê vai tươi",
+          "category": "Thịt tươi cao cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bò viên tươi",
+          "category": "Thịt tươi cao cấp",
+          "highlight": true,
+          "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Thịt mềm ướp sữa",
+          "category": "Thịt mềm"
+        },
+        {
+          "name": "Lạp xưởng Quảng Đông",
+          "category": "Đặc sản"
+        },
+        {
+          "name": "Xúc xích tứ vị",
+          "category": "Đặc sản"
+        }
+      ],
+      "specialSection": {
+        "title": "SETRA 1 LẦN (Đặc quyền Set 299K)",
+        "note": "Nhóm món tươi ngon hảo hạng phục vụ 1 lần kèm set",
+        "items": [
+          {
+            "name": "Khoai đại bản thịt băm mayo",
+            "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80"
+          },
+          {
+            "name": "Lòng mỡ tươi giòn",
+            "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=400&q=80"
+          },
+          {
+            "name": "Cuống tim giòn sần sật",
+            "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+          },
+          {
+            "name": "Sách bò tươi sạch giòn",
+            "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80"
+          }
+        ]
+      },
+      "drinksAndDesserts": {
+        "drinks": [
+          "Coca tươi",
+          "Coca Zero tươi",
+          "Sprite tươi",
+          "Fanta tươi",
+          "Trà hoa quả nhiệt đới",
+          "Trà chanh đào mật ong"
+        ],
+        "fruits": [
+          "Dưa hấu đỏ",
+          "Ổi giòn",
+          "Lê ngọt",
+          "Thanh long",
+          "Củ đậu",
+          "Chôm chôm",
+          "Mận dầm",
+          "Quýt",
+          "Xoài dầm"
+        ],
+        "desserts": [
+          "Pudding Chocolate",
+          "Pudding Dâu Tây",
+          "Tàu hũ hoa nhài thanh mát",
+          "Thạch bột đá đường nâu"
+        ],
+        "iceCream": "Quầy kem que Joyday đủ vị không giới hạn"
+      },
+      "veggiesAndMushrooms": [
+        "Cải thảo",
+        "Cải chíp",
+        "Bắp cải",
+        "Rau tiến vua",
+        "Cải mầm",
+        "Rau cần",
+        "Rau bó xôi",
+        "Khoai môn",
+        "Khoai lang mật",
+        "Củ cải trắng",
+        "Nấm hải sản",
+        "Nấm kim châm",
+        "Nấm đùi gà",
+        "Nấm tai mèo",
+        "Đậu hũ phô mai",
+        "Thanh cua Nhật",
+        "Váng đậu",
+        "Miến khoai lang",
+        "Miến dẹt"
+      ],
+      "meatballs": [
+        "Bò viên tươi",
+        "Sủi cảo nhân tôm",
+        "Xúc xích tứ vị",
+        "Chả cá Hàn Quốc",
+        "Viên cá nhân nấm",
+        "Chả mực xoắn",
+        "Viên hồ lô",
+        "Sủi cảo Hồng Kông"
+      ],
+      "appetizers": [
+        {
+          "name": "Khoai tây chiên phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Gà Karaage rán giòn",
+          "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Hoành thánh kem phô mai",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Cheese ball kéo sợi",
+          "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "panchan": [
+        "Kim chi Hàn Quốc",
+        "Bắp cải muối",
+        "Củ cải muối giòn"
+      ],
+      "sauces": [
+        "Sốt chao hảo hạng",
+        "Sốt chấm bò cay Lẩu Phan",
+        "Sốt me chua ngọt",
+        "Sốt sacha",
+        "Vừng rang thơm",
+        "Dấm đen",
+        "Xì dầu ngọt",
+        "Tỏi phi",
+        "Tỏi băm",
+        "Ớt tươi xay",
+        "Dầu ớt cay nồng",
+        "Quất tươi",
+        "Mùi ta"
+      ],
+      "details": [
+        "Gù hoa tươi",
+        "Nạm bò tươi",
+        "Thăn rồng tươi",
+        "Bắp bò tươi",
+        "Bê vai tươi",
+        "Bò viên tươi",
+        "Set lòng mề cuống tim sách bò (1 lần)"
+      ],
+      "isSelling": true,
+      "iconType": "combo"
+    },
+    {
+      "id": "set-quay-line-39k",
+      "name": "BUFFET QUẦY LINE 39K/NGƯỜI",
+      "badge": "TIÊU CHUẨN",
+      "type": "Kết hợp",
+      "adultPrice": 39000,
+      "childPrice": 39000,
+      "description": "Nước ngọt tươi, Trà hoa quả, Hoa quả theo mùa, Tráng miệng pudding & kem que Joyday không giới hạn.",
+      "imageUrl": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=800&q=80",
+      "broths": [],
+      "highlightItems": [
+        "Coca tươi, Sprite, Fanta",
+        "Trà hoa quả nhiệt đới",
+        "Pudding & Kem que Joyday"
+      ],
+      "meats": [],
+      "veggiesAndMushrooms": [],
+      "meatballs": [],
+      "appetizers": [],
+      "panchan": [],
+      "sauces": [],
+      "drinksAndDesserts": {
+        "drinks": [
+          "Coca tươi",
+          "Coca Zero",
+          "Sprite tươi",
+          "Fanta tươi",
+          "Trà hoa quả nhiệt đới",
+          "Trà chanh đào mật ong"
+        ],
+        "fruits": [
+          "Dưa hấu",
+          "Ổi",
+          "Lê",
+          "Thanh long",
+          "Củ đậu",
+          "Chôm chôm",
+          "Xoài dầm"
+        ],
+        "desserts": [
+          "Pudding chocolate",
+          "Pudding dâu",
+          "Tàu hũ hoa nhài"
+        ],
+        "iceCream": "Kem que Joyday không giới hạn"
+      },
+      "details": [
+        "Coca tươi, Sprite, Fanta",
+        "Trà hoa quả nhiệt đới",
+        "Trà chanh đào mật ong",
+        "Pudding chocolate, dâu",
+        "Kem que Joyday"
+      ],
+      "isSelling": true,
+      "iconType": "combo"
+    },
+    {
+      "id": "set-tra-khong-lo-179k",
+      "name": "TRÀ TRÁI CÂY KHỔNG LỒ 4L",
+      "badge": "PHỔ BIẾN",
+      "type": "Kết hợp",
+      "adultPrice": 179000,
+      "childPrice": 179000,
+      "description": "Bình trà khổng lồ dung tích 4L mát lạnh sảng khoái: Trà Dưa Hấu tươi ngọt hoặc Trà Xoài Xanh Quất Hồng Bì.",
+      "imageUrl": "https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=800&q=80",
+      "broths": [],
+      "highlightItems": [
+        "Trà Dưa Hấu khổng lồ 4L",
+        "Trà Xoài Xanh Quất Hồng Bì 4L"
+      ],
+      "meats": [],
+      "veggiesAndMushrooms": [],
+      "meatballs": [],
+      "appetizers": [],
+      "panchan": [],
+      "sauces": [],
+      "details": [
+        "Trà dưa hấu khổng lồ 4L",
+        "Trà xoài xanh quất hồng bì 4L"
+      ],
+      "isSelling": true,
+      "iconType": "combo"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-a06",
+      "orderCode": "BH-0710-042",
+      "invoiceCode": "HD-0710-042",
+      "tableId": "tbl-a06",
+      "tableCode": "A06",
+      "tableCapacity": 6,
+      "branch": "Đào Duy Anh",
+      "branchAddress": "Số 7 Đào Duy Anh, Đống Đa",
+      "guests": 5,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "18:30",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-1",
+          "setId": "set-buffet-149k",
+          "setName": "BUFFET 149K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 149K/NGƯỜI · Người lớn",
+          "unitPrice": 149000,
+          "quantity": 3,
+          "total": 447000
+        },
+        {
+          "id": "item-2",
+          "setId": "set-buffet-149k",
+          "setName": "BUFFET 149K/NGƯỜI",
+          "target": "child",
+          "label": "BUFFET 149K/NGƯỜI · Trẻ em",
+          "unitPrice": 60000,
+          "quantity": 1,
+          "total": 60000
+        },
+        {
+          "id": "item-3",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 1,
+          "total": 199000
+        }
+      ],
+      "wasteGrams": 100,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 100000,
+      "subtotalSets": 706000,
+      "vatRate": 0.08,
+      "vatBase": 806000,
+      "vatAmount": 64480,
+      "totalAmount": 870480,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-a02",
+      "orderCode": "BH-0710-039",
+      "invoiceCode": "HD-0710-039",
+      "tableId": "tbl-a02",
+      "tableCode": "A02",
+      "tableCapacity": 4,
+      "branch": "Đào Duy Anh",
+      "branchAddress": "Số 7 Đào Duy Anh, Đống Đa",
+      "guests": 3,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "18:25",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-a02-1",
+          "setId": "set-buffet-219k",
+          "setName": "BUFFET 219K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 219K/NGƯỜI · Người lớn",
+          "unitPrice": 219000,
+          "quantity": 3,
+          "total": 657000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 657000,
+      "vatRate": 0.08,
+      "vatBase": 657000,
+      "vatAmount": 52560,
+      "totalAmount": 709560,
+      "paymentMethod": "transfer",
+      "status": "serving"
+    },
+    {
+      "id": "order-a09",
+      "orderCode": "BH-0710-043",
+      "invoiceCode": "HD-0710-043",
+      "tableId": "tbl-a09",
+      "tableCode": "A09",
+      "tableCapacity": 6,
+      "branch": "Đào Duy Anh",
+      "branchAddress": "Số 7 Đào Duy Anh, Đống Đa",
+      "guests": 5,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "19:10",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-a09-1",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 5,
+          "total": 995000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 995000,
+      "vatRate": 0.08,
+      "vatBase": 995000,
+      "vatAmount": 79600,
+      "totalAmount": 1074600,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-a11",
+      "orderCode": "BH-0710-044",
+      "invoiceCode": "HD-0710-044",
+      "tableId": "tbl-a11",
+      "tableCode": "A11",
+      "tableCapacity": 4,
+      "branch": "Đào Duy Anh",
+      "branchAddress": "Số 7 Đào Duy Anh, Đống Đa",
+      "guests": 2,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "19:15",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-a11-1",
+          "setId": "set-buffet-149k",
+          "setName": "BUFFET 149K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 149K/NGƯỜI · Người lớn",
+          "unitPrice": 149000,
+          "quantity": 2,
+          "total": 298000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 298000,
+      "vatRate": 0.08,
+      "vatBase": 298000,
+      "vatAmount": 23840,
+      "totalAmount": 321840,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-lh-a02",
+      "orderCode": "BH-0710-LH02",
+      "invoiceCode": "HD-0710-LH02",
+      "tableId": "tbl-lh-a02",
+      "tableCode": "A02",
+      "tableCapacity": 4,
+      "branch": "Láng Hạ",
+      "branchAddress": "Số 16, Ngõ 59 Láng Hạ, Ba Đình",
+      "guests": 4,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "18:20",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-lh-2",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 4,
+          "total": 796000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 796000,
+      "vatRate": 0.08,
+      "vatBase": 796000,
+      "vatAmount": 63680,
+      "totalAmount": 859680,
+      "paymentMethod": "transfer",
+      "status": "serving"
+    },
+    {
+      "id": "order-lh-a06",
+      "orderCode": "BH-0710-LH06",
+      "invoiceCode": "HD-0710-LH06",
+      "tableId": "tbl-lh-a06",
+      "tableCode": "A06",
+      "tableCapacity": 6,
+      "branch": "Láng Hạ",
+      "branchAddress": "Số 16, Ngõ 59 Láng Hạ, Ba Đình",
+      "guests": 5,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "18:45",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-lh-6",
+          "setId": "set-buffet-219k",
+          "setName": "BUFFET 219K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 219K/NGƯỜI · Người lớn",
+          "unitPrice": 219000,
+          "quantity": 5,
+          "total": 1095000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 1095000,
+      "vatRate": 0.08,
+      "vatBase": 1095000,
+      "vatAmount": 87600,
+      "totalAmount": 1182600,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-lh-b02",
+      "orderCode": "BH-0710-LHB2",
+      "invoiceCode": "HD-0710-LHB2",
+      "tableId": "tbl-lh-b02",
+      "tableCode": "B02",
+      "tableCapacity": 6,
+      "branch": "Láng Hạ",
+      "branchAddress": "Số 16, Ngõ 59 Láng Hạ, Ba Đình",
+      "guests": 6,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "19:05",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-lh-b2",
+          "setId": "set-buffet-299k",
+          "setName": "BUFFET 299K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 299K/NGƯỜI · Người lớn",
+          "unitPrice": 299000,
+          "quantity": 6,
+          "total": 1794000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 1794000,
+      "vatRate": 0.08,
+      "vatBase": 1794000,
+      "vatAmount": 143520,
+      "totalAmount": 1937520,
+      "paymentMethod": "transfer",
+      "status": "serving"
+    },
+    {
+      "id": "order-cg-a02",
+      "orderCode": "BH-0710-CG02",
+      "invoiceCode": "HD-0710-CG02",
+      "tableId": "tbl-cg-a02",
+      "tableCode": "A02",
+      "tableCapacity": 4,
+      "branch": "Hoàng Quốc Việt",
+      "branchAddress": "BT24 KĐT mới Nghĩa Đô, Ngõ 106 Hoàng Quốc Việt, Bắc Từ Liêm",
+      "guests": 3,
+      "cashierName": "Nguyễn Văn Nam",
+      "checkInTime": "18:15",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-cg-1",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 3,
+          "total": 597000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 597000,
+      "vatRate": 0.08,
+      "vatBase": 597000,
+      "vatAmount": 47760,
+      "totalAmount": 644760,
+      "paymentMethod": "transfer",
+      "status": "serving"
+    },
+    {
+      "id": "order-cg-a06",
+      "orderCode": "BH-0710-CG06",
+      "invoiceCode": "HD-0710-CG06",
+      "tableId": "tbl-cg-a06",
+      "tableCode": "A06",
+      "tableCapacity": 6,
+      "branch": "Hoàng Quốc Việt",
+      "branchAddress": "BT24 KĐT mới Nghĩa Đô, Ngõ 106 Hoàng Quốc Việt, Bắc Từ Liêm",
+      "guests": 5,
+      "cashierName": "Nguyễn Văn Nam",
+      "checkInTime": "18:55",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-cg-6",
+          "setId": "set-buffet-219k",
+          "setName": "BUFFET 219K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 219K/NGƯỜI · Người lớn",
+          "unitPrice": 219000,
+          "quantity": 5,
+          "total": 1095000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 1095000,
+      "vatRate": 0.08,
+      "vatBase": 1095000,
+      "vatAmount": 87600,
+      "totalAmount": 1182600,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-cg-b02",
+      "orderCode": "BH-0710-CGB2",
+      "invoiceCode": "HD-0710-CGB2",
+      "tableId": "tbl-cg-b02",
+      "tableCode": "B02",
+      "tableCapacity": 6,
+      "branch": "Hoàng Quốc Việt",
+      "branchAddress": "BT24 KĐT mới Nghĩa Đô, Ngõ 106 Hoàng Quốc Việt, Bắc Từ Liêm",
+      "guests": 4,
+      "cashierName": "Nguyễn Văn Nam",
+      "checkInTime": "19:05",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-cg-b2",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 4,
+          "total": 796000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 796000,
+      "vatRate": 0.08,
+      "vatBase": 796000,
+      "vatAmount": 63680,
+      "totalAmount": 859680,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-th-a02",
+      "orderCode": "BH-0710-TH02",
+      "invoiceCode": "HD-0710-TH02",
+      "tableId": "tbl-th-a02",
+      "tableCode": "A02",
+      "tableCapacity": 4,
+      "branch": "Thái Hà",
+      "branchAddress": "Số 34 Ngõ 131 Thái Hà, Đống Đa",
+      "guests": 2,
+      "cashierName": "Lê Hoàng Minh",
+      "checkInTime": "18:20",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-th-2",
+          "setId": "set-buffet-149k",
+          "setName": "BUFFET 149K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 149K/NGƯỜI · Người lớn",
+          "unitPrice": 149000,
+          "quantity": 2,
+          "total": 298000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 298000,
+      "vatRate": 0.08,
+      "vatBase": 298000,
+      "vatAmount": 23840,
+      "totalAmount": 321840,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-th-a06",
+      "orderCode": "BH-0710-TH06",
+      "invoiceCode": "HD-0710-TH06",
+      "tableId": "tbl-th-a06",
+      "tableCode": "A06",
+      "tableCapacity": 6,
+      "branch": "Thái Hà",
+      "branchAddress": "Số 34 Ngõ 131 Thái Hà, Đống Đa",
+      "guests": 4,
+      "cashierName": "Lê Hoàng Minh",
+      "checkInTime": "18:50",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-th-6",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 4,
+          "total": 796000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 796000,
+      "vatRate": 0.08,
+      "vatBase": 796000,
+      "vatAmount": 63680,
+      "totalAmount": 859680,
+      "paymentMethod": "pos",
+      "status": "serving"
+    },
+    {
+      "id": "order-hd-a02",
+      "orderCode": "BH-0710-HD02",
+      "invoiceCode": "HD-0710-HD02",
+      "tableId": "tbl-hd-a02",
+      "tableCode": "A02",
+      "tableCapacity": 4,
+      "branch": "Hàm Nghi",
+      "branchAddress": "TT01 KĐT Mon City, Số 04 Hàm Nghi, Nam Từ Liêm",
+      "guests": 4,
+      "cashierName": "Trần Quỳnh Trang",
+      "checkInTime": "18:10",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-hd-1",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 4,
+          "total": 796000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 796000,
+      "vatRate": 0.08,
+      "vatBase": 796000,
+      "vatAmount": 63680,
+      "totalAmount": 859680,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-hd-a06",
+      "orderCode": "BH-0710-HD06",
+      "invoiceCode": "HD-0710-HD06",
+      "tableId": "tbl-hd-a06",
+      "tableCode": "A06",
+      "tableCapacity": 6,
+      "branch": "Hàm Nghi",
+      "branchAddress": "TT01 KĐT Mon City, Số 04 Hàm Nghi, Nam Từ Liêm",
+      "guests": 5,
+      "cashierName": "Trần Quỳnh Trang",
+      "checkInTime": "19:00",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-hd-6",
+          "setId": "set-buffet-299k",
+          "setName": "BUFFET 299K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 299K/NGƯỜI · Người lớn",
+          "unitPrice": 299000,
+          "quantity": 5,
+          "total": 1495000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 1495000,
+      "vatRate": 0.08,
+      "vatBase": 1495000,
+      "vatAmount": 119600,
+      "totalAmount": 1614600,
+      "paymentMethod": "transfer",
+      "status": "serving"
+    },
+    {
+      "id": "order-nvc-a02",
+      "orderCode": "BH-0710-NVC02",
+      "invoiceCode": "HD-0710-NVC02",
+      "tableId": "tbl-nvc-a02",
+      "tableCode": "A02",
+      "tableCapacity": 4,
+      "branch": "Nguyễn Văn Cừ",
+      "branchAddress": "Số 485 Nguyễn Văn Cừ, Long Biên",
+      "guests": 3,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "18:35",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-nvc-2",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 3,
+          "total": 597000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 597000,
+      "vatRate": 0.08,
+      "vatBase": 597000,
+      "vatAmount": 47760,
+      "totalAmount": 644760,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-nvc-a06",
+      "orderCode": "BH-0710-NVC06",
+      "invoiceCode": "HD-0710-NVC06",
+      "tableId": "tbl-nvc-a06",
+      "tableCode": "A06",
+      "tableCapacity": 6,
+      "branch": "Nguyễn Văn Cừ",
+      "branchAddress": "Số 485 Nguyễn Văn Cừ, Long Biên",
+      "guests": 4,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "19:00",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-nvc-6",
+          "setId": "set-buffet-219k",
+          "setName": "BUFFET 219K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 219K/NGƯỜI · Người lớn",
+          "unitPrice": 219000,
+          "quantity": 4,
+          "total": 876000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 876000,
+      "vatRate": 0.08,
+      "vatBase": 876000,
+      "vatAmount": 70080,
+      "totalAmount": 946080,
+      "paymentMethod": "transfer",
+      "status": "serving"
+    },
+    {
+      "id": "order-td-a02",
+      "orderCode": "BH-0710-TD02",
+      "invoiceCode": "HD-0710-TD02",
+      "tableId": "tbl-td-a02",
+      "tableCode": "A02",
+      "tableCapacity": 4,
+      "branch": "Thượng Đình",
+      "branchAddress": "Số 278 Thượng Đình, Thanh Xuân",
+      "guests": 4,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "18:40",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-td-2",
+          "setId": "set-buffet-199k",
+          "setName": "BUFFET 199K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 199K/NGƯỜI · Người lớn",
+          "unitPrice": 199000,
+          "quantity": 4,
+          "total": 796000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 796000,
+      "vatRate": 0.08,
+      "vatBase": 796000,
+      "vatAmount": 63680,
+      "totalAmount": 859680,
+      "paymentMethod": "cash",
+      "status": "serving"
+    },
+    {
+      "id": "order-td-a06",
+      "orderCode": "BH-0710-TD06",
+      "invoiceCode": "HD-0710-TD06",
+      "tableId": "tbl-td-a06",
+      "tableCode": "A06",
+      "tableCapacity": 6,
+      "branch": "Thượng Đình",
+      "branchAddress": "Số 278 Thượng Đình, Thanh Xuân",
+      "guests": 5,
+      "cashierName": "Nguyễn Thị Mai",
+      "checkInTime": "19:10",
+      "checkInDate": "07/10/2026",
+      "items": [
+        {
+          "id": "item-td-6",
+          "setId": "set-buffet-299k",
+          "setName": "BUFFET 299K/NGƯỜI",
+          "target": "adult",
+          "label": "BUFFET 299K/NGƯỜI · Người lớn",
+          "unitPrice": 299000,
+          "quantity": 5,
+          "total": 1495000
+        }
+      ],
+      "wasteGrams": 0,
+      "wasteRatePerGram": 1000,
+      "wastePenaltyAmount": 100000,
+      "wasteUnitGrams": 100,
+      "wasteSurcharge": 0,
+      "subtotalSets": 1495000,
+      "vatRate": 0.08,
+      "vatBase": 1495000,
+      "vatAmount": 119600,
+      "totalAmount": 1614600,
+      "paymentMethod": "transfer",
+      "status": "serving"
+    }
+  ],
+  "masterDishes": [
+    {
+      "id": "master-dish-1",
+      "name": "Lẩu Mala",
+      "category": "Nước lẩu",
+      "description": "Cay nồng tê cay",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-2",
+      "name": "Lẩu Kim Chi",
+      "category": "Nước lẩu",
+      "description": "Chua cay thanh ngọt",
+      "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-3",
+      "name": "Lẩu Thái",
+      "category": "Nước lẩu",
+      "description": "Chua cay cốt dừa",
+      "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-4",
+      "name": "Lẩu Hoa Tiêu",
+      "category": "Nước lẩu",
+      "description": "Thanh thơm hoa tiêu",
+      "imageUrl": "https://images.unsplash.com/photo-1547928576-a4a33237cbc3?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-5",
+      "name": "Lẩu Cà Chua",
+      "category": "Nước lẩu",
+      "description": "Chua ngọt tự nhiên",
+      "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-6",
+      "name": "Thịt mềm ướp sữa",
+      "category": "Món thịt",
+      "description": "Đặc trưng",
+      "imageUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-7",
+      "name": "Thịt mềm trứng cút",
+      "category": "Món thịt",
+      "description": "Đặc trưng",
+      "imageUrl": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-8",
+      "name": "Thịt mềm mỹ vị",
+      "category": "Món thịt",
+      "description": "Đặc trưng",
+      "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-9",
+      "name": "Ba chỉ ướp dầu ớt",
+      "category": "Món thịt",
+      "description": "Cay đậm đà",
+      "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-10",
+      "name": "Thịt bò chín",
+      "category": "Món thịt",
+      "description": "Bò tươi"
+    },
+    {
+      "id": "master-dish-11",
+      "name": "Ba chỉ",
+      "category": "Món thịt",
+      "description": "Heo tươi"
+    },
+    {
+      "id": "master-dish-12",
+      "name": "Bắp non",
+      "category": "Món thịt",
+      "description": "Rau củ"
+    },
+    {
+      "id": "master-dish-13",
+      "name": "Heo mỹ vị",
+      "category": "Món thịt",
+      "description": "Heo tươi"
+    },
+    {
+      "id": "master-dish-14",
+      "name": "Bắp heo",
+      "category": "Món thịt",
+      "description": "Heo tươi"
+    },
+    {
+      "id": "master-dish-15",
+      "name": "Trứng bột biển",
+      "category": "Món thịt",
+      "description": "Đặc sắc"
+    },
+    {
+      "id": "master-dish-16",
+      "name": "Gà đùi",
+      "category": "Món thịt",
+      "description": "Gà tươi"
+    },
+    {
+      "id": "master-dish-17",
+      "name": "Tiết vịt",
+      "category": "Món thịt",
+      "description": "Đặc trưng"
+    },
+    {
+      "id": "master-dish-18",
+      "name": "Ruột vịt",
+      "category": "Món thịt",
+      "description": "Đặc trưng"
+    },
+    {
+      "id": "master-dish-19",
+      "name": "Cải thảo",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-20",
+      "name": "Cải chíp",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-21",
+      "name": "Bắp cải",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-22",
+      "name": "Cải ngọt",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-23",
+      "name": "Rau bó xôi",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-24",
+      "name": "Rau tiến vua",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-25",
+      "name": "Cải mầm",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-26",
+      "name": "Rau cần",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-27",
+      "name": "Khoai môn",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-28",
+      "name": "Khoai lang",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-29",
+      "name": "Củ cải",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-30",
+      "name": "Nấm hải sản",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-31",
+      "name": "Nấm kim châm",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-32",
+      "name": "Nấm đùi gà",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-33",
+      "name": "Nấm tai mèo",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-34",
+      "name": "Đậu hũ",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-35",
+      "name": "Khoai tây thái sợi",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-36",
+      "name": "Mỳ gói",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-37",
+      "name": "Váng đậu",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-38",
+      "name": "Miến khoai lang",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-39",
+      "name": "Miến dẹt",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-40",
+      "name": "Tàu hũ ky đông bắc",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-41",
+      "name": "Sủi cảo nhân tôm",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-42",
+      "name": "Xúc xích phô mai",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-43",
+      "name": "Viên cá nhân nấm",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-44",
+      "name": "Chả mực xoắn",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-45",
+      "name": "Chả cua Alaska",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-46",
+      "name": "Đậu hũ phô mai",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-47",
+      "name": "Thanh cua",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-48",
+      "name": "Viên cá nhân tôm",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-49",
+      "name": "Viên hồ lô",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-50",
+      "name": "Sủi cảo Hồng Kông",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-51",
+      "name": "Chả tôm xoắn ống",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-52",
+      "name": "Chả mực viên",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-53",
+      "name": "Chả cá kiểu Hàn Quốc",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-54",
+      "name": "Khoai tây chiên phô mai",
+      "category": "Món khai vị",
+      "description": "Khai vị nóng giòn",
+      "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-55",
+      "name": "Gà Karaage rán giòn",
+      "category": "Món khai vị",
+      "description": "Khai vị nóng giòn",
+      "imageUrl": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-56",
+      "name": "Bánh phồng cá",
+      "category": "Món khai vị",
+      "description": "Khai vị nóng giòn",
+      "imageUrl": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-57",
+      "name": "Hoành thánh kem phô mai",
+      "category": "Món khai vị",
+      "description": "Khai vị nóng giòn",
+      "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-58",
+      "name": "Cheese ball",
+      "category": "Món khai vị",
+      "description": "Khai vị nóng giòn",
+      "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-59",
+      "name": "Bánh bao chiên",
+      "category": "Món khai vị",
+      "description": "Khai vị nóng giòn",
+      "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-60",
+      "name": "Kim chi Hàn Quốc",
+      "category": "Panchan",
+      "description": "Panchan ăn kèm chống ngấy"
+    },
+    {
+      "id": "master-dish-61",
+      "name": "Bắp cải muối",
+      "category": "Panchan",
+      "description": "Panchan ăn kèm chống ngấy"
+    },
+    {
+      "id": "master-dish-62",
+      "name": "Củ cải muối giòn",
+      "category": "Panchan",
+      "description": "Panchan ăn kèm chống ngấy"
+    },
+    {
+      "id": "master-dish-63",
+      "name": "Sốt chao",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-64",
+      "name": "Sốt chấm bò cay",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-65",
+      "name": "Sốt me chua ngọt",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-66",
+      "name": "Sốt sacha",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-67",
+      "name": "Vừng trắng rang",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-68",
+      "name": "Dấm đen",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-69",
+      "name": "Xì dầu ngọt",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-70",
+      "name": "Tỏi phi thơm",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-71",
+      "name": "Tỏi băm tươi",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-72",
+      "name": "Ớt tươi xay",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-73",
+      "name": "Dầu ớt cay nồng",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-74",
+      "name": "Gia vị đúc hải",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-75",
+      "name": "Quất tươi",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-76",
+      "name": "Mùi ta thơm",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-77",
+      "name": "Thịt bò tươi",
+      "category": "Món thịt",
+      "description": "Thịt tươi nâng cấp",
+      "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-78",
+      "name": "Gù hoa tươi",
+      "category": "Món thịt",
+      "description": "Thịt tươi nâng cấp",
+      "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-79",
+      "name": "Thăn rồng tươi",
+      "category": "Món thịt",
+      "description": "Thịt tươi nâng cấp",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-80",
+      "name": "Bắp bò tươi",
+      "category": "Món thịt",
+      "description": "Thịt tươi nâng cấp",
+      "imageUrl": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-81",
+      "name": "Bê vai tươi",
+      "category": "Món thịt",
+      "description": "Thịt tươi nâng cấp",
+      "imageUrl": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-82",
+      "name": "Nạm bò tươi",
+      "category": "Món thịt",
+      "description": "Thịt tươi nâng cấp",
+      "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-83",
+      "name": "Khoai đại bản thịt băm mayo",
+      "category": "Món thịt",
+      "description": "Món mới ra 1 lần",
+      "imageUrl": "https://images.unsplash.com/photo-1576107232684-1279f3908594?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-84",
+      "name": "Đồ viên tươi",
+      "category": "Đồ viên",
+      "description": "Đồ viên thả lẩu"
+    },
+    {
+      "id": "master-dish-85",
+      "name": "Sốt me",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-86",
+      "name": "Vừng trắng",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-87",
+      "name": "Tỏi phi",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-88",
+      "name": "Tỏi băm",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-89",
+      "name": "Ớt tươi",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-90",
+      "name": "Dầu ớt",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-91",
+      "name": "Quất",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-92",
+      "name": "Mùi ta",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-93",
+      "name": "Xúc xích tứ vị",
+      "category": "Món thịt",
+      "description": "Đặc sản Quảng Đông",
+      "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-94",
+      "name": "Lạp xưởng Quảng Đông",
+      "category": "Món thịt",
+      "description": "Đặc sản Quảng Đông",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-95",
+      "name": "Chả cá Hàn Quốc",
+      "category": "Món thịt",
+      "description": "Hải sản"
+    },
+    {
+      "id": "master-dish-96",
+      "name": "Rau mầm",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-97",
+      "name": "Váng đậu giòn",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-98",
+      "name": "Lẩu Mala Hoàng Gia",
+      "category": "Nước lẩu",
+      "description": "Cay nồng tinh tế",
+      "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-99",
+      "name": "Lẩu Kim Chi Thượng Hạng",
+      "category": "Nước lẩu",
+      "description": "Chua thanh đậm vị",
+      "imageUrl": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-100",
+      "name": "Lẩu Thái Cốt Dừa Tươi",
+      "category": "Nước lẩu",
+      "description": "Béo ngậy thơm nồng",
+      "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-101",
+      "name": "Bò viên tươi",
+      "category": "Món thịt",
+      "description": "Thịt tươi cao cấp",
+      "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-102",
+      "name": "Khoai lang mật",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-103",
+      "name": "Củ cải trắng",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-104",
+      "name": "Thanh cua Nhật",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau nấm tươi theo mùa"
+    },
+    {
+      "id": "master-dish-105",
+      "name": "Cheese ball kéo sợi",
+      "category": "Món khai vị",
+      "description": "Khai vị nóng giòn",
+      "imageUrl": "https://images.unsplash.com/photo-1541832676-9b763b0239ab?auto=format&fit=crop&w=400&q=80"
+    },
+    {
+      "id": "master-dish-106",
+      "name": "Sốt chao hảo hạng",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-107",
+      "name": "Sốt chấm bò cay Lẩu Phan",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-108",
+      "name": "Vừng rang thơm",
+      "category": "Nước chấm",
+      "description": "Quầy sốt chấm tự chọn"
+    },
+    {
+      "id": "master-dish-109",
+      "name": "Dưa hấu đỏ",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-110",
+      "name": "Ổi giòn",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-111",
+      "name": "Lê ngọt",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-112",
+      "name": "Thanh long",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-113",
+      "name": "Củ đậu",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-114",
+      "name": "Chôm chôm",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-115",
+      "name": "Mận dầm",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-116",
+      "name": "Quýt",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-117",
+      "name": "Xoài dầm",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-118",
+      "name": "Coca tươi",
+      "category": "Đồ uống",
+      "description": "Đồ uống tươi mát"
+    },
+    {
+      "id": "master-dish-119",
+      "name": "Coca Zero tươi",
+      "category": "Đồ uống",
+      "description": "Đồ uống tươi mát"
+    },
+    {
+      "id": "master-dish-120",
+      "name": "Sprite tươi",
+      "category": "Đồ uống",
+      "description": "Đồ uống tươi mát"
+    },
+    {
+      "id": "master-dish-121",
+      "name": "Fanta tươi",
+      "category": "Đồ uống",
+      "description": "Đồ uống tươi mát"
+    },
+    {
+      "id": "master-dish-122",
+      "name": "Trà hoa quả nhiệt đới",
+      "category": "Đồ uống",
+      "description": "Đồ uống tươi mát"
+    },
+    {
+      "id": "master-dish-123",
+      "name": "Trà chanh đào mật ong",
+      "category": "Đồ uống",
+      "description": "Đồ uống tươi mát"
+    },
+    {
+      "id": "master-dish-124",
+      "name": "Pudding Chocolate",
+      "category": "Tráng miệng",
+      "description": "Tráng miệng ngọt dịu"
+    },
+    {
+      "id": "master-dish-125",
+      "name": "Pudding Dâu Tây",
+      "category": "Tráng miệng",
+      "description": "Tráng miệng ngọt dịu"
+    },
+    {
+      "id": "master-dish-126",
+      "name": "Tàu hũ hoa nhài thanh mát",
+      "category": "Tráng miệng",
+      "description": "Tráng miệng ngọt dịu"
+    },
+    {
+      "id": "master-dish-127",
+      "name": "Thạch bột đá đường nâu",
+      "category": "Tráng miệng",
+      "description": "Tráng miệng ngọt dịu"
+    },
+    {
+      "id": "master-dish-128",
+      "name": "Quầy kem que Joyday đủ vị không giới hạn",
+      "category": "Tráng miệng",
+      "description": "Kem que không giới hạn"
+    },
+    {
+      "id": "master-dish-129",
+      "name": "Lòng mỡ tươi giòn",
+      "category": "Món đặc biệt",
+      "description": "Món đặc biệt phục vụ kèm Set",
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-130",
+      "name": "Cuống tim giòn sần sật",
+      "category": "Món đặc biệt",
+      "description": "Món đặc biệt phục vụ kèm Set",
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-131",
+      "name": "Sách bò tươi sạch giòn",
+      "category": "Món đặc biệt",
+      "description": "Món đặc biệt phục vụ kèm Set",
+      "imageUrl": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=400&q=80",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-132",
+      "name": "Dưa hấu",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-133",
+      "name": "Ổi",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-134",
+      "name": "Lê",
+      "category": "Hoa quả",
+      "description": "Hoa quả tráng miệng theo mùa"
+    },
+    {
+      "id": "master-dish-135",
+      "name": "Coca Zero",
+      "category": "Đồ uống",
+      "description": "Đồ uống tươi mát"
+    },
+    {
+      "id": "master-dish-136",
+      "name": "Pudding dâu",
+      "category": "Tráng miệng",
+      "description": "Tráng miệng ngọt dịu"
+    },
+    {
+      "id": "master-dish-137",
+      "name": "Tàu hũ hoa nhài",
+      "category": "Tráng miệng",
+      "description": "Tráng miệng ngọt dịu"
+    },
+    {
+      "id": "master-dish-138",
+      "name": "Kem que Joyday không giới hạn",
+      "category": "Tráng miệng",
+      "description": "Kem que không giới hạn"
+    },
+    {
+      "id": "master-dish-139",
+      "name": "Lẩu Nấm Thiên Nhiên",
+      "category": "Nước lẩu",
+      "description": "Ngọt thanh từ các loại nấm quý"
+    },
+    {
+      "id": "master-dish-140",
+      "name": "Lẩu Trường Thọ",
+      "category": "Nước lẩu",
+      "description": "Nước hầm xương béo ngậy bổ dưỡng"
+    },
+    {
+      "id": "master-dish-141",
+      "name": "Thăn ngoại bò Úc",
+      "category": "Món thịt",
+      "description": "Thịt bò tươi thái lát mỏng",
+      "highlight": true
+    },
+    {
+      "id": "master-dish-142",
+      "name": "Ba chỉ bò Mỹ cuộn nấm",
+      "category": "Món thịt",
+      "description": "Thịt bò mềm ngọt thơm"
+    },
+    {
+      "id": "master-dish-143",
+      "name": "Nấm đông cô tươi",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Nấm tươi ngọt nước"
+    },
+    {
+      "id": "master-dish-144",
+      "name": "Rau muống chẻ",
+      "category": "Rau, nấm, đồ chay",
+      "description": "Rau xanh giòn tươi"
+    },
+    {
+      "id": "master-dish-145",
+      "name": "Viên tôm hùm phô mai",
+      "category": "Đồ viên",
+      "description": "Nhân phô mai tan chảy"
+    },
+    {
+      "id": "master-dish-146",
+      "name": "Chả cá thác lác tươi",
+      "category": "Đồ viên",
+      "description": "Dai giòn sần sật"
+    },
+    {
+      "id": "master-dish-147",
+      "name": "Ngô ngọt chiên bơ",
+      "category": "Món khai vị",
+      "description": "Vàng giòn thơm bơ"
+    },
+    {
+      "id": "master-dish-148",
+      "name": "Salad rong biển trứng cua",
+      "category": "Panchan",
+      "description": "Thanh mát giòn sần sật"
+    },
+    {
+      "id": "master-dish-149",
+      "name": "Sốt tiêu đen Lẩu Phan",
+      "category": "Nước chấm",
+      "description": "Đậm vị thơm nồng"
+    },
+    {
+      "id": "master-dish-150",
+      "name": "Dưa lưới ngọt",
+      "category": "Hoa quả",
+      "description": "Trái cây tươi mát"
+    },
+    {
+      "id": "master-dish-151",
+      "name": "Trà đào cam sả",
+      "category": "Đồ uống",
+      "description": "Thanh nhiệt sảng khoái"
+    },
+    {
+      "id": "master-dish-152",
+      "name": "Trà dưa hấu khổng lồ 4L",
+      "category": "Đồ uống",
+      "description": "Bình trà trái cây 4L"
+    },
+    {
+      "id": "master-dish-153",
+      "name": "Trà xoài xanh quất hồng bì 4L",
+      "category": "Đồ uống",
+      "description": "Bình trà trái cây 4L"
+    },
+    {
+      "id": "master-dish-154",
+      "name": "Chè khúc bạch hạnh nhân",
+      "category": "Tráng miệng",
+      "description": "Mát lạnh ngọt thanh"
+    },
+    {
+      "id": "master-dish-155",
+      "name": "Hải sản tổng hợp đặc biệt",
+      "category": "Món đặc biệt",
+      "description": "Tôm sú, mực nút, bạch tuộc tươi"
+    }
+  ],
+  "wastePenaltyConfig": {
+    "penaltyAmount": 100000,
+    "unitGrams": 100,
+    "updatedAt": "19/11/2026 18:07",
+    "updatedBy": "Phan Thanh Tùng"
+  },
+  "wastePenaltyHistory": [
+    {
+      "id": "wp-hist-1795111647976",
+      "changedBy": "Phan Thanh Tùng",
+      "timestamp": "19/11/2026 18:07",
+      "oldPenaltyAmount": 100000,
+      "oldUnitGrams": 100,
+      "newPenaltyAmount": 100000,
+      "newUnitGrams": 100
+    },
+    {
+      "id": "wp-hist-1795110373884",
+      "changedBy": "Phan Thanh Tùng",
+      "timestamp": "19/11/2026 17:46",
+      "oldPenaltyAmount": 100000,
+      "oldUnitGrams": 100,
+      "newPenaltyAmount": 100000,
+      "newUnitGrams": 100
+    },
+    {
+      "id": "wp-hist-init",
+      "changedBy": "Phan Thanh Tùng",
+      "timestamp": "01/10/2026 08:30",
+      "oldPenaltyAmount": 80000,
+      "oldUnitGrams": 100,
+      "newPenaltyAmount": 100000,
+      "newUnitGrams": 100
+    }
+  ],
+  "setStatusHistory": [
+    {
+      "id": "set-hist-1795111648674",
+      "changedBy": "Phan Thanh Tùng",
+      "timestamp": "19/11/2026 18:07",
+      "setId": "set-buffet-149k",
+      "setName": "BUFFET 149K/NGƯỜI",
+      "oldStatus": "Ngừng bán",
+      "newStatus": "Đang bán"
+    },
+    {
+      "id": "set-hist-1795111648667",
+      "changedBy": "Phan Thanh Tùng",
+      "timestamp": "19/11/2026 18:07",
+      "setId": "set-buffet-149k",
+      "setName": "BUFFET 149K/NGƯỜI",
+      "oldStatus": "Đang bán",
+      "newStatus": "Ngừng bán"
+    },
+    {
+      "id": "set-hist-1795110374817",
+      "changedBy": "Phan Thanh Tùng",
+      "timestamp": "19/11/2026 17:46",
+      "setId": "set-buffet-149k",
+      "setName": "BUFFET 149K/NGƯỜI",
+      "oldStatus": "Ngừng bán",
+      "newStatus": "Đang bán"
+    },
+    {
+      "id": "set-hist-1795110374810",
+      "changedBy": "Phan Thanh Tùng",
+      "timestamp": "19/11/2026 17:46",
+      "setId": "set-buffet-149k",
+      "setName": "BUFFET 149K/NGƯỜI",
+      "oldStatus": "Đang bán",
+      "newStatus": "Ngừng bán"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log-1795111648674-coqj",
+      "timestamp": "19/11/2026 18:07:28",
+      "isoTimestamp": "2026-11-19T18:07:28.674Z",
+      "username": "phan.thanh.tung",
+      "userName": "Phan Thanh Tùng",
+      "role": "owner",
+      "action": "TOGGLE_SET_STATUS",
+      "actionLabel": "Mở bán lại Set ăn",
+      "targetType": "set",
+      "targetId": "set-buffet-149k",
+      "targetName": "BUFFET 149K/NGƯỜI",
+      "branch": "Tất cả chi nhánh"
+    },
+    {
+      "id": "log-1795111648667-ajra",
+      "timestamp": "19/11/2026 18:07:28",
+      "isoTimestamp": "2026-11-19T18:07:28.667Z",
+      "username": "phan.thanh.tung",
+      "userName": "Phan Thanh Tùng",
+      "role": "owner",
+      "action": "TOGGLE_SET_STATUS",
+      "actionLabel": "Ngừng bán Set ăn",
+      "targetType": "set",
+      "targetId": "set-buffet-149k",
+      "targetName": "BUFFET 149K/NGƯỜI",
+      "branch": "Tất cả chi nhánh"
+    },
+    {
+      "id": "log-1795111648661-4nfh",
+      "timestamp": "19/11/2026 18:07:28",
+      "isoTimestamp": "2026-11-19T18:07:28.661Z",
+      "username": "phan.thanh.tung",
+      "userName": "Phan Thanh Tùng",
+      "role": "owner",
+      "action": "LOGIN_SUCCESS",
+      "actionLabel": "Đăng nhập thành công",
+      "targetType": "auth",
+      "targetId": "user-phan-thanh-tung",
+      "targetName": "Phan Thanh Tùng (phan.thanh.tung)",
+      "branch": "Tất cả chi nhánh"
+    },
+    {
+      "id": "log-1795111648546-39tc",
+      "timestamp": "19/11/2026 18:07:28",
+      "isoTimestamp": "2026-11-19T18:07:28.546Z",
+      "username": "phan.thanh.minh",
+      "userName": "Quản lý cửa hàng",
+      "role": "manager",
+      "action": "LOGIN_SUCCESS",
+      "actionLabel": "Đăng nhập thành công",
+      "targetType": "auth",
+      "targetId": "user-phan-thanh-minh",
+      "targetName": "Quản lý cửa hàng (phan.thanh.minh)",
+      "branch": "Đào Duy Anh"
+    },
+    {
+      "id": "log-1795111648425-qgc8",
+      "timestamp": "19/11/2026 18:07:28",
+      "isoTimestamp": "2026-11-19T18:07:28.425Z",
+      "username": "nguyen.thi.mai",
+      "userName": "Nhân viên",
+      "role": "staff",
+      "action": "LOGIN_SUCCESS",
+      "actionLabel": "Đăng nhập thành công",
+      "targetType": "auth",
+      "targetId": "user-nguyen-thi-mai",
+      "targetName": "Nhân viên (nguyen.thi.mai)",
+      "branch": "Đào Duy Anh"
+    },
+    {
+      "id": "log-1795111647980-1n34",
+      "timestamp": "19/11/2026 18:07:27",
+      "isoTimestamp": "2026-11-19T18:07:27.980Z",
+      "username": "phan.thanh.tung",
+      "userName": "Phan Thanh Tùng",
+      "role": "owner",
+      "action": "UPDATE_WASTE_PENALTY",
+      "actionLabel": "Thay đổi mức phạt thức ăn thừa",
+      "targetType": "config",
+      "targetName": "100.000 VNĐ / 100g",
+      "branch": "Tất cả chi nhánh",
+      "details": "Cũ: 100.000đ/100g"
+    },
+    {
+      "id": "log-1795111647969-9ule",
+      "timestamp": "19/11/2026 18:07:27",
+      "isoTimestamp": "2026-11-19T18:07:27.969Z",
+      "username": "phan.thanh.tung",
+      "userName": "Phan Thanh Tùng",
+      "role": "owner",
+      "action": "LOGIN_SUCCESS",
+      "actionLabel": "Đăng nhập thành công",
+      "targetType": "auth",
+      "targetId": "user-phan-thanh-tung",
+      "targetName": "Phan Thanh Tùng (phan.thanh.tung)",
+      "branch": "Tất cả chi nhánh"
+    },
+    {
+      "id": "log-1795111647857-exy1",
+      "timestamp": "19/11/2026 18:07:27",
+      "isoTimestamp": "2026-11-19T18:07:27.857Z",
+      "username": "phan.thanh.minh",
+      "userName": "Quản lý cửa hàng",
+      "role": "manager",
+      "action": "LOGIN_SUCCESS",
+      "actionLabel": "Đăng nhập thành công",
+      "targetType": "auth",
+      "targetId": "user-phan-thanh-minh",
+      "targetName": "Quản lý cửa hàng (phan.thanh.minh)",
+      "branch": "Đào Duy Anh"
+    },
+    {
+      "id": "log-1795111647737-k4dt",
+      "timestamp": "19/11/2026 18:07:27",
+      "isoTimestamp": "2026-11-19T18:07:27.737Z",
+      "username": "nguyen.thi.mai",
+      "userName": "Nhân viên",
+      "role": "staff",
+      "action": "LOGIN_SUCCESS",
+      "actionLabel": "Đăng nhập thành công",
+      "targetType": "auth",
+      "targetId": "user-nguyen-thi-mai",
+      "targetName": "Nhân viên (nguyen.thi.mai)",
+      "branch": "Đào Duy Anh"
+    },
+    {
+      "id": "log-1795111646005-ik9r",
+      "timestamp": "19/11/2026 18:07:26",
+      "isoTimestamp": "2026-11-19T18:07:26.005Z",
+      "username": "phan.thanh.tung",
+      "userName": "Phan Thanh Tùng",
+      "role": "owner",
+      "action": "LOGIN_SUCCESS",
+      "actionLabel": "Đăng nhập thành công",
+      "targetType": "auth",
+      "targetId": "user-phan-thanh-tung",
+      "targetName": "Phan Thanh Tùng (phan.thanh.tung)",
+      "branch": "Tất cả chi nhánh"
+    }
+  ]
+}
