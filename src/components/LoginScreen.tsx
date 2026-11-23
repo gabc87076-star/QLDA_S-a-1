@@ -1,18 +1,15 @@
 import React, { useState, useRef } from 'react';
-import { Eye, EyeOff, User as UserIcon, LogIn, Soup, Check, AlertTriangle } from 'lucide-react';
+import { Eye, EyeOff, User as UserIcon, LogIn, Soup, AlertTriangle } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { USERS, normalizeBranchName } from '../data/mockData';
 
 export const LoginScreen: React.FC = () => {
-  const { login, selectedBranch, branches, idleExpiredMessage, clearIdleExpiredMessage } = useApp();
-  const [username, setUsername] = useState('nguyen.thi.mai');
+  const { login, idleExpiredMessage, clearIdleExpiredMessage } = useApp();
+  const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const passwordInputRef = useRef<HTMLInputElement>(null);
-
-  const shortBranchName = normalizeBranchName(selectedBranch, branches);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -32,15 +29,6 @@ export const LoginScreen: React.FC = () => {
     } finally {
       setIsSubmitting(false);
     }
-  };
-
-  const handleQuickSelect = (uName: string) => {
-    if (isSubmitting) return;
-    setUsername(uName);
-    setPassword('');
-    setError(null);
-    clearIdleExpiredMessage();
-    passwordInputRef.current?.focus();
   };
 
   return (
@@ -105,9 +93,8 @@ export const LoginScreen: React.FC = () => {
           </div>
         </div>
 
-        {/* Ambient branch info */}
-        <div className="text-white/80 text-xs font-medium z-10 flex items-center justify-between">
-          <span>{shortBranchName} · Vận hành nội bộ</span>
+        {/* Version badge */}
+        <div className="text-white/80 text-xs font-medium z-10 flex items-center justify-end">
           <span className="text-[11px] bg-black/15 px-2 py-0.5 rounded-full">v2.4</span>
         </div>
       </div>
@@ -207,35 +194,6 @@ export const LoginScreen: React.FC = () => {
             </div>
           </form>
 
-          {/* Quick Username Fillers */}
-          <div className="mt-8 pt-6 border-t border-[#E8DED5]">
-            <p className="text-[11px] font-bold text-[#6B7280] uppercase tracking-wider mb-3">
-              Chọn nhanh tên đăng nhập (nhập mật khẩu để xác thực):
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              {USERS.map((u) => (
-                <button
-                  key={u.id}
-                  type="button"
-                  onClick={() => handleQuickSelect(u.username)}
-                  className="flex items-center gap-3 p-2.5 bg-[#FFF9F3]/70 border border-[#E8DED5] rounded-xl hover:border-[#F36C21] hover:bg-[#FFF1E7] text-left transition-all group cursor-pointer"
-                >
-                  <div className="w-8 h-8 rounded-full bg-[#FFF1E7] text-[#E85B0C] border border-[#F36C21]/30 font-extrabold text-xs flex items-center justify-center shrink-0 group-hover:bg-[#F36C21] group-hover:text-white transition-colors">
-                    {u.avatar}
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <p className="text-xs font-bold text-[#1F2937] group-hover:text-[#E85B0C] truncate transition-colors">
-                      {u.role === 'owner' ? 'Phan Thanh Tùng' : u.roleTitle}
-                    </p>
-                    <p className="text-[11px] text-[#6B7280] truncate">
-                      {u.role === 'owner' ? 'Chủ chuỗi' : shortBranchName}
-                    </p>
-                  </div>
-                  <Check className="w-3.5 h-3.5 text-[#F36C21] opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
-                </button>
-              ))}
-            </div>
-          </div>
         </div>
       </div>
     </div>
