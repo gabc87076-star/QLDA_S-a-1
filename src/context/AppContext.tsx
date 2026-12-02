@@ -182,7 +182,6 @@ interface AppContextType {
   }>;
 
   // Dynamic Branch & Shift Config Actions (Owner only)
-  addBranch: (payload: { name: string; address: string }) => Promise<BranchInfo>;
   updateShiftsConfig: (nextShifts: ShiftConfig[]) => Promise<ShiftConfig[]>;
 
   // Role Permissions
@@ -982,31 +981,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({
     }
   };
 
-  // Add Branch (Owner only)
-  const addBranch = async (payload: {
-    name: string;
-    address: string;
-  }): Promise<BranchInfo> => {
-    const res = await authFetch('/api/branches', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
-    });
-    const data = await res.json().catch(() => ({}));
-    if (!res.ok || !data?.branch) {
-      throw new Error(data?.error || 'Không thể thêm chi nhánh mới.');
-    }
-    if (Array.isArray(data.branches)) {
-      branchesRef.current = data.branches;
-      setBranches(data.branches);
-    }
-    setNotifications((prev) => [
-      `Đã thêm chi nhánh ${data.branch.name}`,
-      ...prev,
-    ]);
-    return data.branch as BranchInfo;
-  };
-
   // Update Shift Configuration (Owner only)
   const updateShiftsConfig = async (
     nextShifts: ShiftConfig[]
@@ -1619,7 +1593,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({
         refreshSystemState,
         fetchRevenueReport,
         fetchAuditHistory,
-        addBranch,
         updateShiftsConfig,
         canEditTables,
         canAddSet,
