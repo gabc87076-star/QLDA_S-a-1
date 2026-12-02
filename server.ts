@@ -1096,77 +1096,11 @@ async function startServer() {
     return res.json(serializePublicState(dbState, req.authUser));
   });
 
-  // BRANCHES: GET /api/branches & POST /api/branches (Owner only)
+  // BRANCHES: GET /api/branches
   app.get('/api/branches', (_req, res) => {
     res.setHeader('Cache-Control', 'no-store');
     return res.json({ branches: dbState.branches });
   });
-
-  app.post(
-    '/api/branches',
-    requireAuth,
-    requireRole(['owner'], 'Chỉ Chủ chuỗi mới có quyền thêm chi nhánh mới.'),
-    (req: AuthenticatedRequest, res) => {
-      const rawName = String(req.body?.name || '').trim();
-      const rawAddress = String(req.body?.address || '').trim();
-
-      if (!rawName) {
-        return res.status(400).json({ error: 'Vui lòng nhập tên chi nhánh.' });
-      }
-      if (!rawAddress) {
-        return res.status(400).json({ error: 'Vui lòng nhập địa chỉ chi nhánh.' });
-      }
-
-      const cleanName = rawName.replace(/^Chi nhánh\s+/i, '').trim();
-      const existing = resolveBranchStrict(cleanName, dbState.branches);
-      if (existing) {
-        return res.status(409).json({
-          error: `Chi nhánh "${existing.name}" đã tồn tại trong hệ thống.`,
-        });
-      }
-
-      const slugBase = cleanName
-        .normalize('NFD')
-        .replace(/[\u0300-\u036f]/g, '')
-        .replace(/đ/gi, 'd')
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/^-+|-+$/g, '');
-      const id = slugBase || `branch-${Date.now()}`;
-      const uniqueId = dbState.branches.some((b) => b.id === id)
-        ? `${id}-${Date.now()}`
-        : id;
-
-      const newBranch: BranchInfo = {
-        id: uniqueId,
-        name: cleanName,
-        fullName: `Chi nhánh ${cleanName}`,
-        address: rawAddress,
-      };
-
-      dbState.branches.push(newBranch);
-
-      appendAuditLog({
-        username: req.authUser!.username,
-        userName: req.authUser!.name,
-        role: req.authUser!.role,
-        action: 'CREATE_BRANCH',
-        actionLabel: 'Thêm chi nhánh mới',
-        targetType: 'branch',
-        targetId: newBranch.id,
-        targetName: `${newBranch.name} (${newBranch.address})`,
-        branch: newBranch.name,
-      });
-
-      persistAndBroadcast();
-
-      return res.json({
-        message: `Đã thêm chi nhánh "${newBranch.name}" thành công.`,
-        branch: newBranch,
-        branches: dbState.branches,
-      });
-    }
-  );
 
   // SHIFTS: GET /api/config/shifts & PUT /api/config/shifts (Owner only)
   app.get('/api/config/shifts', (_req, res) => {
