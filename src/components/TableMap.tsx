@@ -13,7 +13,6 @@ import {
   Receipt,
   ArrowRightLeft,
   GitMerge,
-  Building2,
   AlertTriangle,
   X,
 } from 'lucide-react';
@@ -42,7 +41,6 @@ export const TableMap: React.FC = () => {
     saveTable,
     addTable,
     deleteTable,
-    addBranch,
     moveOrderTable,
     mergeOrderTables,
     formatVND,
@@ -83,13 +81,6 @@ export const TableMap: React.FC = () => {
   const [newCapacity, setNewCapacity] = useState(4);
   const [newTableNumberError, setNewTableNumberError] = useState<string | null>(null);
   const [addTableError, setAddTableError] = useState<string | null>(null);
-
-  // Add branch modal state (Owner only)
-  const [isAddingBranch, setIsAddingBranch] = useState(false);
-  const [newBranchName, setNewBranchName] = useState('');
-  const [newBranchAddress, setNewBranchAddress] = useState('');
-  const [addBranchError, setAddBranchError] = useState<string | null>(null);
-  const [isSavingBranch, setIsSavingBranch] = useState(false);
 
   // Move / Merge table modal state
   const [isMoveModalOpen, setIsMoveModalOpen] = useState(false);
@@ -371,33 +362,6 @@ export const TableMap: React.FC = () => {
     }
   };
 
-  const handleCreateNewBranch = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (isSavingBranch) return;
-    if (!newBranchName.trim() || !newBranchAddress.trim()) {
-      setAddBranchError('Vui lòng nhập đầy đủ tên chi nhánh và địa chỉ.');
-      return;
-    }
-    setAddBranchError(null);
-    setIsSavingBranch(true);
-    try {
-      const created = await addBranch({
-        name: newBranchName.trim(),
-        address: newBranchAddress.trim(),
-      });
-      setIsAddingBranch(false);
-      setNewBranchName('');
-      setNewBranchAddress('');
-      setSelectedBranch(created.name);
-      setSelectedTableId(null);
-      showTableToast(`Đã thêm chi nhánh ${created.name} thành công!`);
-    } catch (err: any) {
-      setAddBranchError(err?.message || 'Không thể thêm chi nhánh mới.');
-    } finally {
-      setIsSavingBranch(false);
-    }
-  };
-
   const handleOpenMoveModal = () => {
     setMoveTargetTableId(moveCandidateTables[0]?.id || '');
     setMoveError(null);
@@ -478,22 +442,6 @@ export const TableMap: React.FC = () => {
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
-          {isOwner && (
-            <button
-              type="button"
-              onClick={() => {
-                setNewBranchName('');
-                setNewBranchAddress('');
-                setAddBranchError(null);
-                setIsAddingBranch(true);
-              }}
-              className="inline-flex items-center gap-2 px-4 py-2.5 bg-white hover:bg-[#FFF1E7] text-[#E85B0C] border border-[#F36C21]/30 text-xs md:text-sm font-bold rounded-xl shadow-2xs transition-colors cursor-pointer"
-            >
-              <Building2 className="w-4 h-4" />
-              <span>Thêm chi nhánh</span>
-            </button>
-          )}
-
           {canEditCurrentBranchTables && (
             <button
               onClick={handleOpenAddModal}
@@ -1188,85 +1136,6 @@ export const TableMap: React.FC = () => {
                   className="flex-1 py-2.5 bg-[#F36C21] hover:bg-[#E85B0C] text-white text-xs font-bold rounded-xl shadow-xs transition-colors cursor-pointer"
                 >
                   Tạo bàn
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
-      )}
-
-      {/* Modal: Thêm chi nhánh mới (Owner only) */}
-      {isAddingBranch && (
-        <div className="fixed inset-0 bg-black/40 backdrop-blur-xs flex items-center justify-center p-4 z-50">
-          <div className="bg-white rounded-2xl p-6 max-w-md w-full shadow-2xl border border-[#E8DED5] animate-in fade-in zoom-in-95">
-            <div className="flex items-center justify-between mb-4">
-              <h3 className="text-base font-extrabold text-[#1F2937]">
-                Thêm chi nhánh mới
-              </h3>
-              <button
-                type="button"
-                onClick={() => setIsAddingBranch(false)}
-                className="text-slate-400 hover:text-slate-700 cursor-pointer"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-
-            <form onSubmit={handleCreateNewBranch} className="space-y-4">
-              <div>
-                <label className="block text-xs font-bold text-[#4B5563] mb-1">
-                  Tên chi nhánh *
-                </label>
-                <input
-                  type="text"
-                  value={newBranchName}
-                  onChange={(e) => {
-                    setNewBranchName(e.target.value);
-                    setAddBranchError(null);
-                  }}
-                  placeholder="Ví dụ: Kim Mã"
-                  className="w-full h-10 px-3 border border-[#E8DED5] rounded-xl text-sm font-semibold text-[#1F2937] focus:outline-none focus:ring-2 focus:ring-[#F36C21]"
-                  required
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold text-[#4B5563] mb-1">
-                  Địa chỉ *
-                </label>
-                <input
-                  type="text"
-                  value={newBranchAddress}
-                  onChange={(e) => {
-                    setNewBranchAddress(e.target.value);
-                    setAddBranchError(null);
-                  }}
-                  placeholder="Ví dụ: Số 120 Kim Mã, Ba Đình"
-                  className="w-full h-10 px-3 border border-[#E8DED5] rounded-xl text-sm text-[#1F2937] focus:outline-none focus:ring-2 focus:ring-[#F36C21]"
-                  required
-                />
-              </div>
-
-              {addBranchError && (
-                <div className="p-2.5 rounded-xl bg-red-50 border border-red-200 text-xs font-semibold text-red-600">
-                  {addBranchError}
-                </div>
-              )}
-
-              <div className="flex gap-2 pt-2">
-                <button
-                  type="button"
-                  onClick={() => setIsAddingBranch(false)}
-                  className="flex-1 py-2.5 border border-[#E8DED5] text-xs font-semibold rounded-xl hover:bg-slate-50 transition-colors cursor-pointer"
-                >
-                  Hủy
-                </button>
-                <button
-                  type="submit"
-                  disabled={isSavingBranch}
-                  className="flex-1 py-2.5 bg-[#F36C21] hover:bg-[#E85B0C] disabled:opacity-60 text-white text-xs font-bold rounded-xl shadow-xs transition-colors cursor-pointer"
-                >
-                  {isSavingBranch ? 'Đang tạo...' : 'Tạo chi nhánh'}
                 </button>
               </div>
             </form>
